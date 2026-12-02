@@ -10,6 +10,8 @@ facet_groups:
         label: Q2-2026
       - value: q3_2026
         label: Q3-2026
+      - value: q4_2026
+        label: Q4-2026
       - value: q4_2025
         label: Q4-2025
       - value: q3_2025
@@ -32,6 +34,38 @@ facet_groups:
       - value: training
         label: Training
 events:
+  - title: >-
+      Najaarscongres Vereniging van Rekenkamers
+    description: >
+      Algorithm Audit took part in the autumn congress of the Vereniging van Rekenkamers. [Read more](https://www.rekenkamers.nl/agenda/19662/najaarscongres-2026/)
+      <!-- IMAGE: ![](/images/events/20261127_Najaarscongres_VVR.jpeg) -->
+    image: /images/partner logo-cropped/VVR.svg
+    date: 27-11-2026
+    facets:
+      - value: year_2026
+        label: '2026'
+        hide: true
+      - value: year_q4_2026
+        label: Q4-2026
+        hide: true
+      - value: type_event
+        label: Event
+  - title: >-
+      Global AI Summit for Cities
+    description: >
+      Algorithm Audit took part in the Global AI Summit for Cities. [Read more](https://aiforcities.earth)
+      <!-- IMAGE: ![](/images/events/20261117_Global_AI_Summit_for_Cities.jpeg) -->
+    image: /images/partner logo-cropped/Global AI Summit for Cities.png
+    date: 17-11-2026
+    facets:
+      - value: year_2026
+        label: '2026'
+        hide: true
+      - value: year_q4_2026
+        label: Q4-2026
+        hide: true
+      - value: type_event
+        label: Event
   - title: >-
       Alumnus of the Year Lecture by Jurriaan Parie, Director of Algorithm Audit, Utrecht University
     description: >

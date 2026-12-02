@@ -35,6 +35,38 @@ facet_groups:
         label: Training
 events:
   - title: >-
+      Najaarscongres Vereniging van Rekenkamers
+    description: >
+      Algorithm Audit nam deel aan het najaarscongres van de Vereniging van Rekenkamers. [Lees meer](https://www.rekenkamers.nl/agenda/19662/najaarscongres-2026/)
+      <!-- IMAGE: ![](/images/events/20261127_Najaarscongres_VVR.jpeg) -->
+    image: /images/partner logo-cropped/VVR.svg
+    date: 27-11-2026
+    facets:
+      - value: year_2026
+        label: '2026'
+        hide: true
+      - value: year_q4_2026
+        label: Q4-2026
+        hide: true
+      - value: type_event
+        label: Event
+  - title: >-
+      Global AI Summit for Cities
+    description: >
+      Algorithm Audit nam deel aan de Global AI Summit for Cities. [Lees meer](https://aiforcities.earth)
+      <!-- IMAGE: ![](/images/events/20261117_Global_AI_Summit_for_Cities.jpeg) -->
+    image: /images/partner logo-cropped/Global AI Summit for Cities.png
+    date: 17-11-2026
+    facets:
+      - value: year_2026
+        label: '2026'
+        hide: true
+      - value: year_q4_2026
+        label: Q4-2026
+        hide: true
+      - value: type_event
+        label: Event
+  - title: >-
       Alumnus van het Jaar-lezing Jurriaan Parie, Directeur Algorithm Audit, Universiteit Utrecht
     description: >
       Directeur Jurriaan Parie gaf de Alumnus van het Jaar-lezing 2026 aan de Universiteit Utrecht. [Lees meer](https://www.uu.nl/agenda/alumnus-van-het-jaar-lezing-2026)
