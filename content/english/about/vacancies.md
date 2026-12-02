@@ -6,8 +6,8 @@ image: /images/svg-illustrations/about.svg
 quick_navigation:
   title: Overview
   links:
-    - title: Intern/working student
-      url: '#stagiar'
+    - title: Directeur-bestuurder
+      url: '#directeur'
 dynamic_form_engine:
   - title: Sollicitatieformulier Lead generatieve AI evaluatie
     id: form1
@@ -118,6 +118,86 @@ dynamic_form_engine:
       button_text: Solliciteer
       backend_link: 'https://formspree.io/f/maneqoyd'
 ---
+
+<!-- Item 0 - Directeur-bestuurder -->
+
+{{< accordions_area_open id="directeur" >}}
+
+{{< accordion_item_open title="Directeur-bestuurder (0.8-1.0 fte)" image="/images/logo/logo.svg" id="" background_color="#ffffff" tag1="rolling applications" tag2="0.8-1.0 fte" >}}
+
+{{< button button_text="Solliciteer" button_link="mailto:a.voogt@algorithmaudit.eu" >}}
+
+#### Functietitel: Directeur-bestuurder Stichting Algorithm Audit
+
+Stichting Algorithm Audit is op zoek naar een nieuwe directeur-bestuurder die de stichting verder brengt als toonaangevend kennisplatform over verantwoorde algoritmes en AI. Als directeur-bestuurder ben je het gezicht van Algorithm Audit, geef je leiding aan de uitvoering en bepaal je samen met het bestuur de koers.
+
+#### Over Stichting Algorithm Audit
+
+Algorithm Audit is een Europees kennisplatform voor verantwoorde algoritmes en AI. We zijn een interdisciplinaire en maatschappelijk betrokken organisatie die zich inspant voor publieke kennisopbouw en democratische besluitvorming over AI. Hoewel jong (opgericht in 2021) heeft Algorithm Audit zich weten te vestigen als toonaangevend kennisplatform in dit veld. In Nederland heeft de stichting een belangrijke rol gespeeld in onderzoek naar discriminerende risicoprofilering, onder andere bij DUO. We ontwikkelen methodes voor het evalueren van LLM’s en grote AI-modellen. De stichting wordt veelvuldig gevraagd om in Nederland geleerde lessen elders in Europa te delen. Middels onafhankelijke oordeelsvorming door onze diverse adviescommissies dragen we bij aan publieke kennisopbouw en normering van concrete use cases. We bouwen en onderhouden open source technische tools voor AI auditing en voor implementatie van de AI-verordening. In 2026 ontvingen we voor onze maatschappelijke bijdragen de <a href="https://khmw.nl/winnaar-eerste-prijs-khmw-brouwer-vertrouwensprijzen-2026-algorithm-audit/" target="_blank">Brouwer Vertrouwensprijs van de KHMW</a>.
+
+Na een aantal jaar veel advieswerk te hebben verricht, wil Algorithm Audit zich vanaf medio 2027 weer richten op de ideële kerntaak. De nieuwe directeur-bestuurder krijgt veel vrijheid om de nieuwe werkagenda vorm te geven in samenspraak met het bestuur en in lijn met de statutaire doelstelling (box 1).
+
+<div style="border:1px solid #005AA7; border-radius:4px; padding:1rem 1.25rem; margin-bottom:1rem;">
+
+<b style="color:#005AA7">Box 1 – Statutaire doelen Stichting Algorithm Audit</b>
+
+<b style="color:#005AA7">3.1</b> De Stichting heeft ten doel het bevorderen van de verantwoorde ontwikkeling en inzet van algoritmes en artificiële intelligentie (AI) in het algemeen belang, en voorts al hetgeen in de ruimste zin met één en ander verband houdt, daartoe behoort en/of daartoe bevorderlijk kan zijn.
+
+<b style="color:#005AA7">3.2</b> De Stichting tracht haar doel onder meer te bereiken door:
+
+* het verrichten van onafhankelijk onderzoek naar, advies over en toetsing van algoritmische en AI-toepassingen;
+* het bijeenbrengen van belanghebbenden en experts uit verschillende disciplines;
+* het ontwikkelen en beschikbaar stellen van methoden, instrumenten en standaarden;
+* het opbouwen en delen van kennis;
+* het democratiseren van de besluitvorming over algoritmes en artificiële intelligentie (AI).
+
+</div>
+
+Het bestuur ziet graag dat de onderstaande kernactiviteiten van de stichting worden voortgezet. Voor de precieze invulling daarvan en voor de ontplooiing van overige activiteiten wil het bestuur nadrukkelijk ruimte bieden aan de nieuwe directeur-bestuurder. De eindverantwoordelijkheid is een gezamenlijke aangelegenheid van het gehele bestuur.
+
+* <b style="color:#005AA7">Kennisplatform</b> – Het samenbrengen van kennis uit verschillende disciplines, experts en belanghebbenden om het collectieve leerproces over de verantwoorde inzet van algoritmes en AI aan te jagen, bijvoorbeeld middels het publiceren van white papers of opinie-artikelen en deelname aan het publieke debat middels paneldiscussie en/of het organiseren van events in binnen- of buitenland.
+* <b style="color:#005AA7">Democratische besluitvorming rondom AI</b> – Aanjagen van het democratiseren van AI, bijvoorbeeld door het samenbrengen van adviescommissies die op een deliberatieve en inclusieve wijze normatief advies uitbrengen over concrete ethische kwesties die zich voordoen bij de inzet van algoritmes en AI, met algoprudentie als resultaat.
+
+Voor haar activiteiten wordt de stichting onder andere ondersteund door filantropische fondsen zoals het <a href="https://europeanaifund.org/" target="_blank">European AI & Society Fund</a>.
+
+#### Wie zoeken we?
+
+* <b style="color:#005AA7">Inhoudelijk sterk:</b> je hebt ruime ervaring in het veld van verantwoorde AI en een heldere visie op de maatschappelijke prioriteiten.
+* <b style="color:#005AA7">Goed netwerk:</b> je kent het maatschappelijke veld rondom verantwoorde AI in Nederland en Europa, weet wie de belangrijke spelers zijn en hebt daar al een netwerk.
+* <b style="color:#005AA7">Strategisch:</b> je ziet waar de stichting het verschil kan maken en vertaalt dat naar concrete beleidsdoelen, projecten en financiering.
+* <b style="color:#005AA7">Ondernemend:</b> je hebt een pioniersmentaliteit, leert snel en je kan leidinggeven.
+* <b style="color:#005AA7">Verbindend:</b> je bindt medewerkers, partners en financiers aan je, en bent kritisch maar constructief richting alle belanghebbenden.
+* <b style="color:#005AA7">Integer:</b> je hebt hart voor de missie en transparantie staat bij jou hoog in het vaandel.
+* <b style="color:#005AA7">Communicatief:</b> je bent diplomatiek en representatief, je kan helder communiceren zowel voor een specialistisch als een breder publiek. Je beheerst Nederlands en Engels uitstekend in woord en geschrift.
+
+<span style="color:#005AA7">NB:</span> Bovenstaande lijst is het profiel van een ideale kandidaat. Voldoe je aan enkele kenmerken en denk je relatief snel naar dit functieprofiel toe te kunnen groeien, solliciteer en licht dit toe in je brief!
+
+#### Wat zijn je taken?
+
+* <b style="color:#005AA7">Kennisplatform:</b> interdisciplinaire kennisopbouw en -uitwisseling met experts uit academie, industrie en beleid. Aanjagen van het publieke debat over verantwoorde AI, bijvoorbeeld met white papers, opiniestukken, panels en events in binnen- en buitenland.
+* <b style="color:#005AA7">Democratische besluitvorming over AI:</b> bijvoorbeeld door casusonderzoek en oordeelsvorming over concrete ethische vraagstukken waarbij experts en belanghebbenden worden betrokken.
+* <b style="color:#005AA7">Fondsenwerving:</b> nieuwe financiering aantrekken in de vorm van projectsubsidie, filantropische ondersteuning, eventueel via aanvragen van ANBI-status.
+* <b style="color:#005AA7">Dagelijkse leiding:</b> aansturen van het team en eindverantwoordelijkheid voor projectmanagement en PR; samen met boekhouder en penningmeester verantwoordelijk voor de financiën.
+* <b style="color:#005AA7">Representatie:</b> je bent het gezicht van de stichting en neemt actief deel aan het publieke debat.
+
+#### Wat bieden we?
+
+* Een invloedrijke functie bij een organisatie met impact en met veel vrijheid om de koers te bepalen;
+* Dienstverband van 0.8-1.0 fte. Aanvankelijk bruto maandsalaris op basis van 1.0 fte €5.200-€6.200/maand;
+  * Groei is afhankelijk van de ontwikkeling van de stichting;
+  * Excl. vakantietoeslag, 13e maand, pensioenopbouw, thuiswerkvergoeding;
+  * 26 vakantiedagen;
+* Arbeidsovereenkomst voor één jaar met uitzicht op vast contract;
+* Hybride werken, met reizen naar Den Haag en af en toe Brussel;
+* Een ruime inwerkperiode met de vertrekkende directeur-bestuurder.
+
+#### Interesse?
+
+Stuur je cv en motivatiebrief naar Ariën Voogt (bestuurslid) via [a.voogt@algorithmaudit.eu](mailto:a.voogt@algorithmaudit.eu). De startdatum bepalen we in overleg. De vacature staat open tot zij is vervuld. Kandidaten worden op doorlopende basis geselecteerd en uitgenodigd voor gesprek.
+
+{{< accordion_item_close >}}
+
+{{< accordions_area_close >}}
 
 <!-- Item 1 -->
 
@@ -307,86 +387,3 @@ Vragen over de vacature of de procedure? Stuur een email naar [a.voogt@algorithm
 {{< accordion_item_close >}}
 
 {{< accordions_area_close >}} -->
-
-<!-- Item 3 - Stagiair -->
-
-{{< accordions_area_open id="stagiair" >}}
-
-{{< accordion_item_open title="Intern (0.6-1.0 fte) (Dutch speaking only)" image="/images/logo/logo.svg" id="" background_color="#ffffff" tag1="rolling application" >}}
-
-{{< button button_text="Solliciteer" button_link="#form2" >}}
-
-#### Functietitel: Stagiair/werkstudent (0.6-1.0 fte) 
-
-Wil jij concreet bijdragen aan de verantwoorde inzet van AI en algoritmes? En wil jij dat doen vanuit een onafhankelijke en maatschappelijke rol waarbij ieders belangen worden meegenomen? Kom stichting Algorithm Audit versterken als Stagiair en draag bij aan de collectieve kennisopbouw over verantwoorde AI. 
-
-#### Over stichting Algorithm Audit
-
-Stichting Algorithm Audit is een Europees kennisplatform voor AI-standaarden op het gebied van bias en verantwoorde inzet. We zijn een technisch onderlegde, sterk interdisciplinaire en maatschappelijk betrokken organisatie die zich inspant voor publieke kennis over AI en algoritmes. Door het verrichten van not-for-profit projectwerk zijn we een alternatief voor commerciële consulting, waarbij we minimaal dezelfde kwaliteitsstandaarden hanteren maar dan zonder winstmaximalisatie. We adviseren voornamelijk publieke sector organisaties en zetten ons actief in om kennisuitwisseling tussen overheidsorganisaties aan te jagen. We verrichten projectwerk voor onder meer de Europese Commissie, de Raad van Europa, de Dienst Uitvoering Onderwijs (DUO) en Nederlandse gemeenten. 
-
-Voor specifieke vraagstukken bouwen we open source tools waar iedereen iets aan heeft, bijvoorbeeld voor het evalueren van general purpose AI-modellen of ten behoeve van de implementatie van de AI-verordening. Door casusonderzoek en onafhankelijke oordeelsvorming door diverse adviescommissies dragen we bij aan publieke kennisopbouw en normering van concrete use cases. 
-
-Wij zijn een jonge, enthousiaste en snelgroeiende organisatie met een klein kernteam maar met een groot netwerk van academici, beleidsmakers en experts in Nederland en Europa waar we mee samenwerken. Ons kantoor is gevestigd in Den Haag. 
-
-#### Werkzaamheden
-
-Als stagiair/werkstudent bij Algorithm Audit:
-
-* Draai je mee in het team van Algorithm Audit bestaande uit ervaren consultants;
-* Draag je schriftelijk bij aan o.a. technisch en/of juridische analyses, presentaties, beschrijvingen en mogelijk doorontwikkeling van technische tools;
-* Help je bij de praktische aspecten die komen kijken bij het runnen van een jonge organisatie, zoals het organiseren van events, PR en communicatie;
-* Stem je je precieze takenpakket in samenspraak af, afhankelijk van je beschikbaarheid en affiniteit; 
-* Doe je veel ervaring op en vind je het leuk expertise te ontwikkelen in verschillende vakgebieden. 
-
-#### Wie zoeken wij?
-
-* Je bent bezig met een relevante masteropleiding; 
-* Je vindt het leuk om aan multidisciplinaire thema’s te werken. Je laat je niet afschrikken door jargon van een ander vakgebied;  
-* Je hebt aantoonbare affiniteit met verantwoorde inzet van AI en algoritmes (aantoonbare multidisciplinaire ervaring is een pré); 
-* Je bent gedreven en op de hoogte van het publieke debat rondom AI en algoritmes; 
-* Je bent staat om in een klein team in goede afstemming te werken en ook veel zelfstandig op te pakken;  
-* Volledige werkvaardigheid in Nederlands en Engels.
-
-#### Vaardigheden
-
-* Je bent bezig met een relevante masteropleiding;
-* Je vindt het leuk om aan multidisciplinaire thema’s te werken. Je laat je niet afschrikken door jargon van een ander vakgebied;
-* Je hebt aantoonbare affiniteit met verantwoorde inzet van AI en algoritmes (aantoonbare multidisciplinaire ervaring is een pré);
-* Je bent gedreven en op de hoogte van het publieke debat rondom AI en algoritmes;
-* Je bent staat om in een klein team in goede afstemming te werken en ook veel zelfstandig op te pakken;
-* Volledige werkvaardigheid in Nederlands en Engels.
-
-#### Wat verwachten wij?
-
-* Je komt minimaal 3-5 dagen in de week naar ons kantoor in Den Haag;
-* Bereidheid om binnenlands te reizen, en incidenteel Europees;
-* Nederlandse nationaliteit of werkvergunning.
-
-#### Wat bieden wij? 
-
-* Een kleine enthousiaste organisatie die een pionier is op het gebied van verantwoorde algoritmes en AI in de praktijk, en dit doet vanuit een onafhankelijke en maatschappelijke rol; 
-* Begeleiding: wekelijkse check-in, inhoudelijk meedenken en meelezen bij je (tussen)producten, constructieve feedback en het helpen ontwikkelen van professionele vaardigheden; 
-* Een vergoeding:
-  * €750,- per maand voor een fulltime stage;
-  * Bij minder beschikbaarheid komen we samen tot een redelijke afstemming. 
-
-#### Praktische opmerkingen
-
-* Deze vacature staat open voor doorlopende sollicitaties;
-* Op basis van de aangeleverde documenten kun je worden uitgenodigd voor een online kennismakingsgesprek;
-* Bij een wederzijdse match volgen 1-2 vervolggesprekken op locatie;
-* De startdatum wordt in overleg bepaald.
-
-#### Diversiteit en inclusie
-
-Nadenken over verantwoorde algoritmes kunnen we alleen als we ieders perspectief meenemen. We hechten daarom sterk aan diversiteit en inclusie in al onze werkzaamheden, met name in het betrekken van verschillende belanghebbende groepen. Ook als organisatie willen we diversiteit weerspiegelen m.b.t. bijvoorbeeld gender, culturele en disciplinaire achtergrond.
-
-#### Contact
-
-Vragen over de vacature of de procedure? Stuur een email naar [info@algorithmaudit.eu](mailto:info@algorithmaudit.eu).
-
-{{< dynamic_form_engine index="1" >}}
-
-{{< accordion_item_close >}}
-
-{{< accordions_area_close >}}
