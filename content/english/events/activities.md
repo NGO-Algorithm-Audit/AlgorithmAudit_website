@@ -71,7 +71,7 @@ events:
     description: >
       Director Jurriaan Parie gave the Alumnus of the Year Lecture 2026 at Utrecht University. [Read more](https://www.uu.nl/agenda/alumnus-van-het-jaar-lezing-2026)
       ![](/images/events/20261112_Alumnus_lecture_UU.jpeg)
-    image: /images/partner logo-cropped/UtrechtUniversity.PNG
+    image: /images/partner logo-cropped/UtrechtUniversity.png
     date: 12-11-2026
     facets:
       - value: year_2026
