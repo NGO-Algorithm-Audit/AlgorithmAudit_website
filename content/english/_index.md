@@ -53,6 +53,13 @@ overview_block:
 Activity_Feed:
   featured_title: Featured
   featured_activities:
+    - title: 'Vacancy: Director'
+      intro: >
+        Algorithm Audit is looking for a new director to lead the foundation as a knowledge platform for responsible algorithms and AI (0.8-1.0 fte, Dutch speaking).
+      link: /about/vacancies/#directeur
+      image: /images/logo/logo.svg
+      date: 02-12-2026
+      type: vacancy
     - title: The need for Dutch guardrails for generative AI
       intro: >
         Blog posts explaining the necessity and path forward for developing Dutch generative AI guardrails
@@ -60,12 +67,6 @@ Activity_Feed:
       image: /images/partner logo-cropped/ai-guardrails-logo.svg
       date: 29-09-2026
       type: blog
-    - title: Masterclass GPAI
-      intro: >
-        Express your interest in the next edition of our Masterclass AI Evaluation and be added to the waiting list, date TBD. 
-      link: /events/registration/
-      image: /images/events/20260625_GPAI_event.png
-      type: masterclass
   featured_button_text: More items
   featured_button_link: /knowledge-platform/knowledge-base/
   items_title: Upcoming events

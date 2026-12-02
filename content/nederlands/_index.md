@@ -56,6 +56,13 @@ overview_block:
 Activity_Feed:
   featured_title: Uitgelicht
   featured_activities:
+    - title: 'Vacature: Directeur-bestuurder'
+      intro: >
+        Stichting Algorithm Audit zoekt een nieuwe directeur die de stichting verder brengt als toonaangevend kennisplatform over verantwoorde algoritmes en AI (0.8-1.0 fte).
+      link: /nl/about/vacancies/#directeur
+      image: /images/logo/logo.svg
+      date: 02-12-2026
+      type: vacature
     - title: De noodzaak van Nederlandse vangrails voor generatieve AI
       intro: >
         Blogpost die de noodzaak en de aanpak toelicht voor het ontwikkelen van Nederlandse vangrails voor generatieve AI
@@ -63,12 +70,6 @@ Activity_Feed:
       image: /images/partner logo-cropped/ai-guardrails-logo.svg
       date: 29-09-2026
       type: blog
-    - title: Masterclass GPAI
-      intro: >
-        Geef aan dat je interesse hebt in de volgende editie van onze Masterclass AI-evaluatie en word toegevoegd aan de wachtlijst; datum nog nader te bepalen.
-      link: /nl/events/registration/
-      image: /images/events/20260625_GPAI_event.png
-      type: masterclass
   featured_button_text: Meer items
   featured_button_link: /nl/knowledge-platform/knowledge-base/
   items_title: Aankomende events
