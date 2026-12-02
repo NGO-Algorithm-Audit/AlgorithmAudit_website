@@ -7,6 +7,8 @@ image: /images/svg-illustrations/about.svg
 quick_navigation:
   title: Overview
   links:
+    - title: Spin-off ClassifyMyAI
+      url: '#ClassifyMyAI'
     - title: Brouwer Trust Prize
       url: '#KHMW'
     - title: DUO2 Addendum Preventing prejudice
@@ -19,7 +21,36 @@ quick_navigation:
 
 <!-- KHMW -->
 
-{{< accordions_area_open id="KHWM">}}
+{{< accordions_area_open >}}
+
+<!-- ClassifyMyAI -->
+
+{{< accordion_item_open title="Launch spin-off ClassifyMyAI and search for new director" id="ClassifyMyAI" background_color="#ffffff" tag1="02-12-2026" tag2="ClassifyMyAI" tag3="Spin-off" image="/images/partner logo-cropped/ClassifyMyAI.png" >}}
+
+<b>THE HAGUE – Today marks the launch of ClassifyMyAI, a spin-off company of Algorithm Audit, which provides European organisations with a software service for meeting their legal obligations around AI. Jurriaan Parie, director of Algorithm Audit, will become director of ClassifyMyAI and has expressed the wish to shift his focus toward fulltime commercial work in the longer term. Algorithm Audit has therefore started the search for a new director.</b>
+
+#### Why a spin-off
+The main service offered by ClassifyMyAI is based on the open-source [AI AQT tool](/technical-tools/implementation-tool/#tool) developed by Algorithm Audit. The tool helps organisations with mapping how norms and regulations apply to their AI applications. The tool is widely used, and demand is growing for full implementation support. Meeting that demand requires a dedicated and professional SaaS service, which does not fit the scope of Algorithm Audit as a nonprofit. The board of Algorithm Audit has therefore approved the launch of a separate entity that is entirely dedicated to the software service.
+
+Everything that is currently open source remains open source. The AI AQT tool and its documentation stay publicly available on the Algorithm Audit website, and they will continue to be updated and maintained. The paid service pertains to the software back-end, full organizational support, and additional functionalities.
+
+#### Relationship between Algorithm Audit and ClassifyMyAI
+ClassifyMyAI is a commercial SaaS service primarily aimed at small- and medium-sized enterprises and public organisations across Europe. The service offers dynamic questionnaires for different policy frameworks, including the AI Act, GDPR, NIS2 and ISO standards. For more information, see the <a href="https://classifymyai.com/en" target="_blank">website</a> of ClassifyMyAI.
+
+Because ClassifyMyAI builds on the knowledge developed by the nonprofit, Algorithm Audit holds a passive stake in the company. This means a part of the company's revenue flows back to the nonprofit, whereas the nonprofit has no role in the company's commercial activities. ClassifyMyAI will be led by Jurriaan Parie. The two organisations operate independently of each other.
+
+"Algorithm Audit exists to advance public knowledge on responsible AI, not to run a software business. With ClassifyMyAI, the tool that grew out of our work can reach many more organisations and with all the professional support they need, while our open source knowledge and tools stay open. Both organisations can now do what they do best, and in their own way contribute to the responsible deployment of AI in Europe," says Ariën Voogt, board member of Algorithm Audit.
+
+#### New director sought
+Jurriaan Parie becomes the director of ClassifyMyAI and has expressed the wish to fully direct his time to entrepreneurial activities in the course of 2027. This means Algorithm Audit has started the search for a new director. We are looking for an inspiring leader who can guide the mission of Algorithm Audit and strengthen its position as a trusted voice on responsible AI in Europe. Since Jurriaan’s continuing engagement is critical for ongoing operations, he will remain director of Algorithm Audit until a successor is found. The vacancy is available <a href="/about/vacancies/">here</a>.
+
+#### Press contact
+<a href="mailto:info@algorithmaudit.eu">info@algorithmaudit.eu</a>
+
+#### About Algorithm Audit
+Algorithm Audit is a European non-profit knowledge platform for responsible AI. It publishes research and guidance, advises public sector organisations, convenes independent advisory commissions on concrete use-cases, and develops open source tools for AI evaluation. See for more information: <a href="https://algorithmaudit.eu/" target="_blank">https://algorithmaudit.eu/</a>.
+
+{{< accordion_item_close >}}
 
 {{< accordion_item_open title="Algorithm Audit wins Brouwer Trust Prize of €100.000" id="KHMW" background_color="#ffffff" tag1="19-01-2026" tag2="KHMW" tag3="Brouwer Trust Prize" image="/images/partner logo-cropped/KHMW.png" >}}
 
