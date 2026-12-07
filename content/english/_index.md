@@ -71,11 +71,6 @@ Activity_Feed:
   featured_button_link: /knowledge-platform/knowledge-base/
   items_title: Upcoming events
   activities:
-     - title: College 'AI toetsen - recht en ethiek onderzoeken in de praktijk'
-       link: https://www.universiteitleiden.nl/onderwijs/opleidingen/professionals/lla/specialisatieopleiding-artificial-intelligence-recht-en-ethiek/programma#bijeenkomst-4-vrijdag-27-november-2026,bijeenkomst-5-vrijdag-4-december-2026
-       image: /images/partner logo-cropped/UniversiteitLeidenLogo.svg.png
-       date: 4-12-2026
-       type: event
   items_button_text: More events
   items_button_link: /events/activities/
 Areas_of_AI_expertise:

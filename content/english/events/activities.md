@@ -35,6 +35,22 @@ facet_groups:
         label: Training
 events:
   - title: >-
+      College 'AI toetsen - recht en ethiek onderzoeken in de praktijk'
+    description: >
+      Algorithm Audit gave a lecture at Leiden University. [Read more](https://www.universiteitleiden.nl/onderwijs/opleidingen/professionals/lla/specialisatieopleiding-artificial-intelligence-recht-en-ethiek/programma#bijeenkomst-4-vrijdag-27-november-2026,bijeenkomst-5-vrijdag-4-december-2026)
+      <!-- IMAGE: ![](/images/events/20261204_AI_toetsen_Leiden.jpeg) -->
+    image: /images/partner logo-cropped/UniversiteitLeidenLogo.svg.png
+    date: 04-12-2026
+    facets:
+      - value: year_2026
+        label: '2026'
+        hide: true
+      - value: year_q4_2026
+        label: Q4-2026
+        hide: true
+      - value: type_presentation
+        label: Presentation
+  - title: >-
       Najaarscongres Vereniging van Rekenkamers
     description: >
       Algorithm Audit took part in the autumn congress of the Vereniging van Rekenkamers. [Read more](https://www.rekenkamers.nl/agenda/19662/najaarscongres-2026/)
