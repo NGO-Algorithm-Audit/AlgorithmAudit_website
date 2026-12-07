@@ -70,7 +70,7 @@ Activity_Feed:
   featured_button_text: More items
   featured_button_link: /knowledge-platform/knowledge-base/
   items_title: Upcoming events
-  activities:
+  activities: []
   items_button_text: More events
   items_button_link: /events/activities/
 Areas_of_AI_expertise:
